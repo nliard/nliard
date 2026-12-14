@@ -20,8 +20,7 @@ More projects are coming around detection rules, SOC automation and AI agent mon
 
 Beyond the code
 Technical columnist and member of the scientific committee of Global Security Mag.
-Member of the CLUSIF "Augmented SOC" working group.
-Speaker and workshop co-lead at Les Assises de la Sécurité.
+
 Let's connect
 
 The best way to reach me is LinkedIn. I am always happy to talk about security operations, detection engineering and AI agent security.
